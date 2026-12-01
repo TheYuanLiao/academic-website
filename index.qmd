@@ -1,6 +1,6 @@
 ---
 title: "Yuan Liao"
-description-meta: "Yuan Liao - Postdoctoral Research Fellow in Mobility and Data Science"
+description-meta: "Yuan Liao - Incoming Assistant Professor in Urban Mobility Science at Chalmers University of Technology"
 image: "files/images/avatar.jpg"
 page-navigation: false
 toc: false
@@ -50,15 +50,18 @@ listing:
 
 :::{#hero-heading}
 
-I am a postdoctoral research fellow at the Department of Human Geography, **Lund University**, Sweden. My research sits at the intersection of data science and human mobility, focusing on understanding urban mobility patterns and social inequality using large-scale geolocation data, spatial analytics, and transport modeling. I am particularly interested in leveraging emerging data sources, such as mobile phone data, to support environmentally and socially sustainable urban transformations. 
+I am a postdoctoral research fellow at the Department of Human Geography, **Lund University**, Sweden. In April 2027, I will join **Chalmers University of Technology** as a Tenure-Track Assistant Professor in the Division of Urban Design and Planning, Department of Architecture and Civil Engineering.
 
-My recent work on mobility includes a systematic review of empirical evidence on socio-spatial segregation and human mobility, and a study using 320,000 smartphone devices in Sweden to examine how limited mobility affects experienced segregation among foreign-born minorities. My research has been funded by the Swedish Research Council in support of policies promoting diversity and addressing urban inequality (with **Chalmers University of Technology**, Sweden and **Technical University of Denmark**).
+My research focuses on **Urban Mobility Science**, bringing together large-scale data, computational modelling, and spatial analysis to understand how people move through and interact with cities, and how to make mobility systems accessible, socially equitable, sustainable, and resilient. Having completed my PhD at Chalmers in 2021, I return after several years of research across institutions and disciplines at the **Technical University of Denmark** and Lund University.
+
+My recent work includes a systematic review of empirical evidence on socio-spatial segregation and human mobility, and a study using 320,000 smartphone devices in Sweden to examine how limited mobility affects experienced segregation among foreign-born minorities. This research has been funded by the Swedish Research Council in support of policies promoting diversity and addressing urban inequality.
 
 ## Research Interests
 
-- Data Science
-- Mobility and Urban Science
-- Sustainable Mobility
+- **Urban Mobility Science**: how people move through and interact with cities
+- **Mobility Data Science & Computational Modelling**: large-scale geolocation and mobile phone data, transport and agent-based models
+- **Accessibility & Social Equity**: segregation, inequality in mobility and access to opportunities
+- **Sustainable & Resilient Mobility Systems**: low-carbon transitions, how mobility responds to disruptions
 
 ## Education
 

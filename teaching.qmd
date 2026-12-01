@@ -5,6 +5,11 @@ title-block-banner: false
 ---
 
 ## Courses
+### 2026
+
+**SGER43 GIS for the Social Sciences**<br>
+*Lund University, Department of Human Geography*<br>
+Role: Lecturer
 
 ### 2025
 
