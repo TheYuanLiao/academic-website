@@ -39,7 +39,7 @@ Roles: TA, TA Manager, and Course Administrator
 
 ## Supervision
 
-I have supervised or co-supervised 7 master's students and 1 PhD student.
+I have supervised or co-supervised 9 master's students (including 1 ongoing) and 1 PhD student.
 
 ### PhD Students
 
@@ -49,6 +49,11 @@ Chalmers University of Technology, Department of Space, Earth and Environment<br
 Role: Co-supervisor (Main supervisor: Frances Sprei)
 
 ### Master's Students
+
+**Zihao Zhang** (ongoing)<br>
+*Understanding Human Mobility with Large-Scale Geospatial Data*<br>
+Polytechnic University of Milan, Milan, Italy<br>
+Role: Supervisor
 
 **Carl Torbjörnsson** (2024)<br>
 *Evaluating the Impact of the 9-Euro Ticket on Activity Patterns and Social Mixing in Germany*<br>
